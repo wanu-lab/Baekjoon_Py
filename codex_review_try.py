@@ -9,7 +9,7 @@ def find(numbers, target):
         if numbers[mid] == target:
             return mid
         if numbers[mid] < target:
-            low = mid
+            low = mid + 1
         else:
             high = mid - 1
     return -1
